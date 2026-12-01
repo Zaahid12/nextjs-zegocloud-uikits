@@ -1,3 +1,5 @@
+> **Note:** This project is based on ZEGOCLOUD sample code. For local setup, copy `.env.example` to `.env.local` and add your own values. Never commit `.env.local`. The current code reads the server secret through a `NEXT_PUBLIC_` setting, which can expose it in the browser, so do not use a real production secret without changing this.
+
 # Project Introduction
 
 This project is the integration sample code of UIKits Web SDK from ZEGOCLOUD, coding by next.js framework
